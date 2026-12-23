@@ -1,5 +1,5 @@
 # Using a debian image.
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 ENV DEBIAN_FRONTEND=noninteractive
 # Updating and installing all the requiered deps.
 RUN apt update
